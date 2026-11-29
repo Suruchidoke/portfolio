@@ -9,7 +9,7 @@
     content="Portfolio of Suruchi Ramdas Doke, an Artificial Intelligence & Data Science Engineering student specializing in Software Development.">
 
   <!-- Styling -->
-  <link rel="stylesheet" href="style.css?v=7.0">
+  <link rel="stylesheet" href="style.css?v=8.0">
 
   <!-- Lucide Icons CDN -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -83,7 +83,9 @@
         <div class="hero-image-container">
           <div class="hero-image-glow"></div>
           <div class="hero-image-frame">
-            <img src="assets/photo.png" alt="Suruchi Doke - AI &amp; Data Science Engineer" class="hero-photo">
+            <img src="assets/photo.png"
+              onerror="if (!this.dataset.tried) { this.dataset.tried='1'; this.src='assets/Photo.png'; } else if (this.dataset.tried==='1') { this.dataset.tried='2'; this.src='assets/photo.PNG'; }"
+              alt="Suruchi Doke - AI &amp; Data Science Engineer" class="hero-photo">
           </div>
           <div class="hero-floating-badge badge-role">
             <i data-lucide="sparkles"></i>
@@ -903,7 +905,7 @@
   </footer>
 
   <!-- Script Loader -->
-  <script src="script.js?v=7.0"></script>
+  <script src="script.js?v=8.0"></script>
 </body>
 
 </html>
