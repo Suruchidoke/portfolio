@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suruchi Doke | AI &amp; Data Science Engineer — Portfolio v2</title>
+  <meta name="description"
+    content="Portfolio of Suruchi Ramdas Doke, B.E. AI &amp; Data Science Engineering student building machine learning systems, full-stack web apps, and data-driven software.">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style-v2.css?v=1.1">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <!-- Subtle Engineering Dot/Grid Backdrop -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">SD</span>
+        <span class="brand-name">suruchi<span class="brand-accent">.doke</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#top" class="nav-link active">Overview</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Journey</a>
+        <a href="#activities" class="nav-link">Beyond Code</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle Light/Dark Mode"
+          title="Switch Light / Dark Theme">
+          <i data-lucide="sun" class="icon-sun"></i>
+          <i data-lucide="moon" class="icon-moon"></i>
+        </button>
+        <a href="index.html" class="preview-pill" title="Compare with original design">Original v1</a>
+        <a href="#contact" class="btn-nav-cta">
+          Hire / Connect <i data-lucide="arrow-up-right"></i>
+        </a>
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu"
+          aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =====================================
+         HERO BENTO GRID
+         ===================================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="bento-hero">
+          <!-- Primary Intro Card -->
+          <div class="bento-card hero-main-card">
+            <div class="hero-top-meta">
+              <span class="status-pill">
+                <span class="status-dot"></span>
+                Open for Software &amp; AI/DS Placements (2027)
+              </span>
+              <span class="location-pill">
+                <i data-lucide="map-pin"></i> Navi Mumbai, India
+              </span>
+            </div>
+
+            <h1 class="hero-headline">
+              Engineering <span class="gradient-text">Intelligent Systems</span> &amp; Production Software.
+            </h1>
+
+            <div class="hero-typing-row">
+              <span class="mono-prefix">&gt;_</span>
+              <span id="typed-role"></span><span class="cursor-bar">|</span>
+            </div>
+
+            <p class="hero-summary">
+              I'm <strong>Suruchi Ramdas Doke</strong>, a B.E. Artificial Intelligence &amp; Data Science student at
+              DMCE, Airoli. I build end-to-end machine learning pipelines, anomaly detection engines, and clean
+              full-stack applications using Python, FastAPI, Scikit-Learn, and React.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">
+                Explore 7 Projects <i data-lucide="arrow-down-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                Get In Touch <i data-lucide="mail"></i>
+              </a>
+              <div class="hero-socials">
+                <a href="https://github.com/Suruchidoke" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                  aria-label="GitHub" title="GitHub">
+                  <i data-lucide="github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/suruchi-doke-965899283/" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="LinkedIn" title="LinkedIn">
+                  <i data-lucide="linkedin"></i>
+                </a>
+                <a href="https://www.youtube.com/@suruchidoke" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="YouTube" title="YouTube">
+                  <i data-lucide="youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portrait Bento Card -->
+          <div class="bento-card hero-photo-card">
+            <div class="photo-frame">
+              <img src="assets/photo.png"
+                onerror="if (!this.dataset.tried) { this.dataset.tried='1'; this.src='assets/Photo.png'; } else if (this.dataset.tried==='1') { this.dataset.tried='2'; this.src='assets/photo.PNG'; }"
+                alt="Suruchi Doke — AI &amp; Data Science Engineer" class="portrait-img">
+              <div class="photo-overlay-bar">
+                <div>
+                  <div class="photo-name">Suruchi Doke</div>
+                  <div class="photo-sub">B.E. AI &amp; Data Science</div>
+                </div>
+                <span class="photo-badge">2023–2027</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Quick Highlight Bento Metrics -->
+          <div class="bento-card metric-card">
+            <div class="metric-icon accent-emerald"><i data-lucide="layers"></i></div>
+            <div class="metric-value">7 Production</div>
+            <div class="metric-label">Shipped AI, Career, FinTech, Security &amp; EdTech Builds</div>
+          </div>
+
+          <div class="bento-card metric-card">
+            <div class="metric-icon accent-cyan"><i data-lucide="cpu"></i></div>
+            <div class="metric-value">94.9% Acc.</div>
+            <div class="metric-label">Explainable Hybrid NLP Engine (MediaLens)</div>
+          </div>
+
+          <div class="bento-card metric-card">
+            <div class="metric-icon accent-violet"><i data-lucide="shield-check"></i></div>
+            <div class="metric-value">ML + RL</div>
+            <div class="metric-label">Isolation Forest &amp; PPO Security Mitigation</div>
+          </div>
+
+          <div class="bento-card metric-card">
+            <div class="metric-icon accent-amber"><i data-lucide="scroll-text"></i></div>
+            <div class="metric-value">Modi Script</div>
+            <div class="metric-label">Paleography, Karate &amp; 300+ Audience Anchor</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         TECHNICAL TOOLKIT BENTO
+         ===================================== -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">01 / CAPABILITIES</span>
+          <h2 class="section-title">Engineering Stack &amp; Toolkit</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="bento-card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-icon accent-cyan"><i data-lucide="code-2"></i></div>
+              <h3>Languages &amp; Core</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="tech-chip">Python</span>
+              <span class="tech-chip">Java</span>
+              <span class="tech-chip">SQL</span>
+              <span class="tech-chip">JavaScript</span>
+              <span class="tech-chip">TypeScript</span>
+              <span class="tech-chip">HTML5 / Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="bento-card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-icon accent-emerald"><i data-lucide="brain-circuit"></i></div>
+              <h3>AI, ML &amp; Data Science</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="tech-chip">Scikit-Learn</span>
+              <span class="tech-chip">Pandas &amp; NumPy</span>
+              <span class="tech-chip">NLP &amp; TF-IDF</span>
+              <span class="tech-chip">TensorFlow</span>
+              <span class="tech-chip">Isolation Forest</span>
+              <span class="tech-chip">Stable-Baselines3 (PPO)</span>
+              <span class="tech-chip">Gemini / Groq RAG</span>
+              <span class="tech-chip">Matplotlib &amp; Seaborn</span>
+            </div>
+          </div>
+
+          <div class="bento-card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-icon accent-violet"><i data-lucide="server"></i></div>
+              <h3>Backend &amp; Frontend</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="tech-chip">FastAPI</span>
+              <span class="tech-chip">Flask</span>
+              <span class="tech-chip">React.js</span>
+              <span class="tech-chip">React Native / Expo</span>
+              <span class="tech-chip">Node.js</span>
+              <span class="tech-chip">Streamlit</span>
+              <span class="tech-chip">JavaFX</span>
+            </div>
+          </div>
+
+          <div class="bento-card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-icon accent-amber"><i data-lucide="database"></i></div>
+              <h3>Databases &amp; Workflow</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="tech-chip">MongoDB</span>
+              <span class="tech-chip">SQLite</span>
+              <span class="tech-chip">PostgreSQL / MySQL</span>
+              <span class="tech-chip">Supabase</span>
+              <span class="tech-chip">Git &amp; GitHub</span>
+              <span class="tech-chip">Figma / UI Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         FEATURED PROJECTS SECTION
+         ===================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow">02 / SELECTED WORK</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill active" data-filter="all">All (7)</button>
+            <button type="button" class="filter-pill" data-filter="ai-ml">AI &amp; ML (5)</button>
+            <button type="button" class="filter-pill" data-filter="data-science">Data Science &amp; NLP (4)</button>
+            <button type="button" class="filter-pill" data-filter="software-dev">Full-Stack &amp; Software (6)</button>
+            <button type="button" class="filter-pill" data-filter="security">Security &amp; Privacy (2)</button>
+          </div>
+        </div>
+
+        <div class="projects-bento-grid">
+          <!-- Project 1: CareerIQ -->
+          <article class="bento-card project-card reveal" data-category="ai-ml data-science software-dev">
+            <div class="project-media">
+              <img src="assets/careeriq.png"
+                onerror="this.onerror=null; this.src='assets/careeriq.svg';"
+                alt="CareerIQ Career Intelligence &amp; Resume Analytics Platform" loading="lazy">
+              <span class="project-highlight-badge">Live Hosted &bull; TF-IDF + KMeans</span>
+            </div>
+            <div class="project-body">
+              <div class="project-domain">AI &amp; NLP Career Tech &bull; Full-Stack Analytics</div>
+              <h3 class="project-name">CareerIQ</h3>
+              <p class="project-desc">
+                A full-stack Career Intelligence Platform featuring PDF/DOCX resume parsing, transparent TF-IDF &amp;
+                cosine-similarity job matching, KMeans career clustering, skill-gap detection, and personalized weekly
+                learning roadmaps.
+              </p>
+              <div class="project-tech-row">
+                <span>React + TS</span>
+                <span>FastAPI</span>
+                <span>Scikit-Learn</span>
+                <span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://careeriq-frontend-kohl.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="proj-btn proj-btn-primary">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/Suruchidoke/CareerIQ" target="_blank" rel="noopener noreferrer"
+                  class="proj-btn">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="https://www.linkedin.com/in/suruchi-doke-965899283/" target="_blank" rel="noopener noreferrer"
+                  class="proj-btn">
+                  <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: SafeFlow -->
+          <article class="bento-card project-card reveal" data-category="ai-ml data-science software-dev security">
+            <div class="project-media">
+              <img src="assets/safeflow.png" alt="SafeFlow AI Intrusion Analyser Dashboard" loading="lazy">
+              <span class="project-highlight-badge">PPO RL + Anomaly Detection</span>
+            </div>
+            <div class="project-body">
+              <div class="project-domain">AI &amp; Cybersecurity &bull; Telemetry Analytics</div>
+              <h3 class="project-name">SafeFlow</h3>
+              <p class="project-desc">
+                A real-time, AI-driven website security system designed to detect and mitigate malicious network traffic
+                using an Isolation Forest anomaly detector paired with a PPO Reinforcement Learning decision engine.
+              </p>
+              <div class="project-tech-row">
+                <span>Stable-Baselines3</span>
+                <span>Python</span>
+                <span>React</span>
+                <span>Isolation Forest</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Suruchidoke/Safeflow-Website-Security-Intrusion-Analyser" target="_blank"
+                  rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="https://www.linkedin.com/posts/suruchi-doke-965899283_cybersecurity-machinelearning-systemdesign-activity-7464389464237162497-Q2Ma?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEUCKx0B_mDrY389cPH0-pmvDcBWVr8ptQo"
+                  target="_blank" rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: SpendSense AI -->
+          <article class="bento-card project-card reveal" data-category="ai-ml data-science software-dev">
+            <div class="project-media">
+              <img src="assets/spendsense.png" alt="SpendSense AI Financial Dashboard" loading="lazy">
+              <span class="project-highlight-badge">Integer-Paise Precision</span>
+            </div>
+            <div class="project-body">
+              <div class="project-domain">AI FinTech &amp; Wealth &bull; Anomaly Detection</div>
+              <h3 class="project-name">SpendSense AI</h3>
+              <p class="project-desc">
+                A production-grade personal finance and wealth analytics platform combining integer-paise precision
+                accounting, Pandas cashflow aggregations, Scikit-learn Isolation Forest anomaly alerts, and a grounded
+                AI assistant.
+              </p>
+              <div class="project-tech-row">
+                <span>FastAPI</span>
+                <span>SQLite</span>
+                <span>Pandas</span>
+                <span>Scikit-Learn</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Suruchidoke/SpendSenseAI" target="_blank" rel="noopener noreferrer"
+                  class="proj-btn">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="https://www.linkedin.com/posts/suruchi-doke_python-fastapi-studentdeveloper-activity-7532812996302163968-Zh_D?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEUCKx0B_mDrY389cPH0-pmvDcBWVr8ptQo"
+                  target="_blank" rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: SmartBite -->
+          <article class="bento-card project-card reveal" data-category="ai-ml software-dev">
+            <div class="project-media">
+              <img src="assets/smartbite.png" alt="SmartBite AI Health Tracker &amp; Grocery Optimizer" loading="lazy">
+              <span class="project-highlight-badge">Live Hosted &bull; Gemini RAG</span>
+            </div>
+            <div class="project-body">
+              <div class="project-domain">AI Nutrition &amp; Biometrics &bull; Zero-Waste Grocery</div>
+              <h3 class="project-name">SmartBite</h3>
+              <p class="project-desc">
+                A production-grade AI health platform and zero-waste grocery optimizer combining Mifflin-St Jeor
+                biometric modeling, multi-cuisine meal planning, automated pantry deduction, and a Google Gemini 3.6
+                Flash RAG assistant.
+              </p>
+              <div class="project-tech-row">
+                <span>Gemini 3.6 Flash</span>
+                <span>Flask</span>
+                <span>MongoDB</span>
+                <span>RAG</span>
+              </div>
+              <div class="project-links">
+                <a href="https://smartbite-ai-based-health-tracker-with.onrender.com/" target="_blank"
+                  rel="noopener noreferrer" class="proj-btn proj-btn-primary">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://youtu.be/icBAQZzy-A0" target="_blank" rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="youtube"></i> Video
+                </a>
+                <a href="https://github.com/Suruchidoke/SmartBite---Ai-based-health-tracker-with-grocery-optimisation."
+                  target="_blank" rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="github"></i> Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: MediaLens -->
+          <article class="bento-card project-card reveal" data-category="ai-ml data-science">
+            <div class="project-media">
+              <img src="assets/medialens.png" alt="MediaLens Headline Manipulation Analyzer" loading="lazy">
+              <span class="project-highlight-badge">94.9% Accuracy XAI</span>
+            </div>
+            <div class="project-body">
+              <div class="project-domain">NLP &amp; Explainable AI &bull; Hybrid ML Engine</div>
+              <h3 class="project-name">MediaLens</h3>
+              <p class="project-desc">
+                An explainable hybrid NLP system combining TF-IDF + Logistic Regression (70%) with a rule-based
+                linguistic heuristic engine (30%) to detect, score (0–100), and deconstruct manipulative headline
+                tactics in real time.
+              </p>
+              <div class="project-tech-row">
+                <span>Scikit-Learn</span>
+                <span>Groq LLM</span>
+                <span>Python</span>
+                <span>Streamlit</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Suruchidoke/Clickbait_intensity-analyser" target="_blank"
+                  rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="https://www.linkedin.com/in/suruchi-doke-965899283/" target="_blank" rel="noopener noreferrer"
+                  class="proj-btn">
+                  <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: TraceZero -->
+          <article class="bento-card project-card reveal" data-category="software-dev security">
+            <div class="project-media">
+              <img src="assets/tracezero.png" alt="TraceZero Privacy Protection Desktop App" loading="lazy">
+              <span class="project-highlight-badge">Desktop GUI + CLI</span>
+            </div>
+            <div class="project-body">
+              <div class="project-domain">Security &amp; Privacy &bull; Desktop Application</div>
+              <h3 class="project-name">TraceZero</h3>
+              <p class="project-desc">
+                A privacy-focused desktop application and CLI tool built in Java &amp; JavaFX to protect user privacy by
+                scrubbing hidden EXIF, author, and GPS location metadata from images, PDFs, DOCX, and ZIP archives.
+              </p>
+              <div class="project-tech-row">
+                <span>Java</span>
+                <span>JavaFX</span>
+                <span>Metadata Sanitizer</span>
+                <span>CLI</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Suruchidoke/TraceZero-File-Metadata-Privacy-Protection-Tool" target="_blank"
+                  rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="https://www.linkedin.com/posts/suruchi-doke-965899283_java-javafx-cybersecurity-activity-7467486344718479360-iR26?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEUCKx0B_mDrY389cPH0-pmvDcBWVr8ptQo"
+                  target="_blank" rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: FearGo -->
+          <article class="bento-card project-card reveal" data-category="software-dev">
+            <div class="project-media">
+              <img src="assets/feargo.png" alt="FearGo Real-time Classroom Hub" loading="lazy">
+              <span class="project-highlight-badge">Real-Time WebSockets</span>
+            </div>
+            <div class="project-body">
+              <div class="project-domain">EdTech Solution &bull; Mobile &amp; Web App</div>
+              <h3 class="project-name">FearGo</h3>
+              <p class="project-desc">
+                An interactive classroom engagement mobile and web app built using React Native and Supabase WebSockets,
+                enabling real-time anonymous doubts, live pulse checks, and interactive MCQs for active classrooms.
+              </p>
+              <div class="project-tech-row">
+                <span>React Native</span>
+                <span>Expo</span>
+                <span>Supabase</span>
+                <span>WebSockets</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Suruchidoke/FearGo---Website-Security-Intrusion-Analyser" target="_blank"
+                  rel="noopener noreferrer" class="proj-btn">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="https://www.linkedin.com/in/suruchi-doke-965899283/" target="_blank" rel="noopener noreferrer"
+                  class="proj-btn">
+                  <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         EXPERIENCE & ENGINEERING FOCUS
+         ===================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">03 / BACKGROUND</span>
+          <h2 class="section-title">Education &amp; Engineering Journey</h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="bento-card journey-timeline-card reveal">
+            <div class="timeline-list">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-meta">2023 – 2027 &bull; Undergraduate Degree</div>
+                <h3>B.E. in Artificial Intelligence &amp; Data Science</h3>
+                <div class="timeline-org">Datta Meghe College of Engineering, Airoli, Navi Mumbai</div>
+                <p>
+                  Building strong foundations in Data Structures &amp; Algorithms, Machine Learning modeling, Database
+                  Management Systems (SQL/MySQL), and Software Engineering fundamentals for tech placements.
+                </p>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-meta">2024 – PRESENT &bull; Engineering Practice</div>
+                <h3>Software &amp; AI Systems Development</h3>
+                <div class="timeline-org">Full-Stack &amp; Applied ML</div>
+                <p>
+                  Designing end-to-end systems combining FastAPI/Flask backends, React/React Native interfaces, and ML
+                  models (Scikit-Learn, RL, NLP), alongside consistent DSA problem-solving.
+                </p>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-meta">2023 – PRESENT &bull; Cultural &amp; Archival Leadership</div>
+                <h3>Member &amp; Core Event Coordinator</h3>
+                <div class="timeline-org">Marathi Vangmay Mandal (Cultural Club)</div>
+                <p>
+                  Coordinating flagship literary and cultural festivals, managing team logistics, and studying the
+                  historical Modi script (मोडी लिपी) to interpret archival Maratha-era manuscripts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card philosophy-card reveal">
+            <div class="philosophy-top">
+              <span class="mono-badge">ENGINEERING_ETHOS.md</span>
+              <h3>How I Approach Software &amp; AI</h3>
+              <p>
+                My workflow centers around clean system architecture, data precision, and shipping complete, usable
+                products rather than isolated notebooks.
+              </p>
+            </div>
+
+            <div class="ethos-list">
+              <div class="ethos-item">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Precision First</strong>
+                  <span>From integer-paise financial ledgers to calibrated ML scoring pipelines.</span>
+                </div>
+              </div>
+              <div class="ethos-item">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Explainable AI</strong>
+                  <span>Hybrid systems combining statistical models with transparent, human-readable reasoning.</span>
+                </div>
+              </div>
+              <div class="ethos-item">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Full-Lifecycle Delivery</strong>
+                  <span>Comfortable bridging Python ML APIs, relational/NoSQL databases, and responsive UIs.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         BEYOND THE CODE (EXTRACURRICULARS)
+         ===================================== -->
+    <section class="section" id="activities">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">04 / BEYOND THE CODE</span>
+          <h2 class="section-title">Leadership, Discipline &amp; Heritage</h2>
+        </div>
+
+        <div class="activities-bento">
+          <div class="bento-card activity-tile reveal">
+            <div class="activity-top">
+              <span class="activity-icon accent-amber"><i data-lucide="shield"></i></span>
+              <span class="activity-badge">Discipline &amp; Grit</span>
+            </div>
+            <h3>Karate &amp; Roller Skating</h3>
+            <p>
+              Competitive training instilled mental toughness, focus, and resilience to bounce back after every fall —
+              fueling persistence when debugging complex systems.
+            </p>
+            <div class="activity-tags">
+              <span>Mental Fortitude</span>
+              <span>Physical Stamina</span>
+            </div>
+          </div>
+
+          <div class="bento-card activity-tile reveal">
+            <div class="activity-top">
+              <span class="activity-icon accent-emerald"><i data-lucide="mic"></i></span>
+              <span class="activity-badge">Executive Presence</span>
+            </div>
+            <h3>Event Anchoring &amp; Hosting</h3>
+            <p>
+              Lead anchor and emcee for flagship college events hosting 300+ students and dignitaries — building stage
+              poise and spontaneous live communication agility.
+            </p>
+            <div class="activity-tags">
+              <span>300+ Audience</span>
+              <span>Stage Poise</span>
+            </div>
+          </div>
+
+          <div class="bento-card activity-tile reveal">
+            <div class="activity-top">
+              <span class="activity-icon accent-cyan"><i data-lucide="scale"></i></span>
+              <span class="activity-badge">Critical Thinking</span>
+            </div>
+            <h3>Competitive Debates</h3>
+            <p>
+              Collegiate debate participant sharpening rapid argument deconstruction and clear, data-backed persuasion
+              under real-time pressure.
+            </p>
+            <div class="activity-tags">
+              <span>Analytical Reasoning</span>
+              <span>Rhetoric</span>
+            </div>
+          </div>
+
+          <div class="bento-card activity-tile activity-wide reveal">
+            <div class="activity-top">
+              <span class="activity-icon accent-violet"><i data-lucide="users"></i></span>
+              <span class="activity-badge">Team Leadership</span>
+            </div>
+            <h3>Marathi Vangmay Mandal</h3>
+            <p>
+              Core coordinator handling end-to-end event planning, administrative logistics, budget tracking, vendor
+              negotiation, and cross-functional team alignment under tight execution windows.
+            </p>
+            <div class="activity-tags">
+              <span>Crisis Resolution</span>
+              <span>Cross-Functional Alignment</span>
+            </div>
+          </div>
+
+          <div class="bento-card activity-tile activity-wide reveal">
+            <div class="activity-top">
+              <span class="activity-icon accent-rose"><i data-lucide="scroll"></i></span>
+              <span class="activity-badge">Linguistic Heritage</span>
+            </div>
+            <h3>Modi Script (मोडी लिपी)</h3>
+            <p>
+              Learned the historical cursive administrative script of the Marathi language from the Maratha Empire era
+              — developing deep visual pattern recognition and calligraphic attention to detail.
+            </p>
+            <div class="activity-tags">
+              <span>Archival Paleography</span>
+              <span>Pattern Recognition</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         CONTACT SECTION
+         ===================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">05 / GET IN TOUCH</span>
+          <h2 class="section-title">Let's Build Something Meaningful</h2>
+        </div>
+
+        <div class="contact-bento">
+          <div class="bento-card contact-left reveal">
+            <div>
+              <span class="status-pill">
+                <span class="status-dot"></span>
+                Available for Placements &amp; Internships
+              </span>
+              <h3 class="contact-lead">Ready to contribute to high-impact engineering teams.</h3>
+              <p class="contact-copy">
+                Have an open Software Engineering, AI/ML, or Data Engineering role, or want to collaborate on a technical
+                project? Reach out directly or drop a message.
+              </p>
+
+              <div class="contact-items">
+                <a href="mailto:suruchidoke@gmail.com" class="contact-row">
+                  <span class="contact-row-icon"><i data-lucide="mail"></i></span>
+                  <div>
+                    <span class="contact-row-label">Email</span>
+                    <span class="contact-row-val">suruchidoke@gmail.com</span>
+                  </div>
+                </a>
+                <div class="contact-row">
+                  <span class="contact-row-icon"><i data-lucide="map-pin"></i></span>
+                  <div>
+                    <span class="contact-row-label">Location</span>
+                    <span class="contact-row-val">Navi Mumbai, India (Open to Remote / Relocation)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-bottom">
+              <a href="https://www.linkedin.com/in/suruchi-doke-965899283/" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline full-btn">
+                <i data-lucide="file-text"></i> View Full Experience &amp; Profile
+              </a>
+              <div class="contact-socials">
+                <a href="https://github.com/Suruchidoke" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                  aria-label="GitHub">
+                  <i data-lucide="github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/suruchi-doke-965899283/" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="LinkedIn">
+                  <i data-lucide="linkedin"></i>
+                </a>
+                <a href="https://www.youtube.com/@suruchidoke" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="YouTube">
+                  <i data-lucide="youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card contact-right reveal">
+            <form id="contact-form" class="v2-form">
+              <div class="form-two-col">
+                <div class="field-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+                </div>
+                <div class="field-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="recruiter@company.com" required>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Software Engineer Opportunity / Collaboration">
+              </div>
+
+              <div class="field-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary full-btn">
+                Send Message <i data-lucide="send"></i>
+              </button>
+
+              <div class="form-status success" id="form-success">
+                <i data-lucide="check-circle"></i> Thank you! Your message has been sent successfully.
+              </div>
+              <div class="form-status error" id="form-error">
+                <i data-lucide="alert-triangle"></i> Failed to send. Please check your network and try again.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="v2-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Suruchi Ramdas Doke. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Switch to Original Design (v1)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script-v2.js?v=1.0"></script>
+</body>
+
+</html>
