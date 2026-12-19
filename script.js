@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Change Header background on scroll
   const handleHeaderScroll = () => {
+    if (!header) return;
     if (window.scrollY > 50) {
       header.classList.add('scrolled');
     } else {
@@ -79,10 +80,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================
   const typedTextSpan = document.getElementById('typed-text');
   const roles = [
-    'AI & Data Science Student',
-    'Aspiring Software Engineer',
-    'Machine Learning Enthusiast',
-    'Problem Solver'
+    'an AI & Data Science Student',
+    'an Aspiring Software Engineer',
+    'a Machine Learning Enthusiast',
+    'a Problem Solver'
   ];
   const typingDelay = 100;
   const erasingDelay = 50;
@@ -137,6 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       projectCards.forEach(card => {
+        card.style.transitionDelay = '0s';
         card.style.opacity = '0';
         card.style.transform = 'scale(0.95) translateY(14px)';
       });
@@ -166,6 +168,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================
   const revealElements = document.querySelectorAll('.reveal');
 
+  // Ensure hero elements are visible immediately on load
+  document.querySelectorAll('#hero .reveal').forEach(el => el.classList.add('active'));
+
   if ('IntersectionObserver' in window) {
     const revealObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach(entry => {
@@ -176,11 +181,15 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     }, {
-      threshold: 0.15,
-      rootMargin: '0px 0px -50px 0px' // Trigger slightly before full view
+      threshold: 0.02,
+      rootMargin: '0px 0px -10px 0px'
     });
 
-    revealElements.forEach(el => revealObserver.observe(el));
+    revealElements.forEach(el => {
+      if (!el.classList.contains('active')) {
+        revealObserver.observe(el);
+      }
+    });
   } else {
     // Fallback if observer is not supported
     revealElements.forEach(el => el.classList.add('active'));

@@ -91,6 +91,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: var(--header-height);
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
 }
@@ -516,12 +517,12 @@ button {
    HERO SECTION
    ========================================== */
 .hero {
-  min-height: calc(100vh - var(--header-height));
+  min-height: 100vh;
   display: flex;
   align-items: center;
   position: relative;
-  overflow: hidden;
-  padding: 2.5rem 0 3rem 0;
+  overflow-x: hidden;
+  padding: calc(var(--header-height) + 1.5rem) 0 3rem 0;
 }
 
 .hero-grid {
